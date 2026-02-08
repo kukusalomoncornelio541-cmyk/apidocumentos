@@ -1,0 +1,8 @@
+
+{
+  "name": "API Documentos IDE - Cornelio Kuku Salomon",
+  "description": "Entorno de desarrollo y simulador de Pipeline CI/CD para la API Documentos.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
